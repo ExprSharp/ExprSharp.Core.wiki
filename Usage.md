@@ -6,7 +6,7 @@ This is a dynamic object.
 
 ```
 func{
-    a=class(),
+    a=class{},
     a.name="name",
     print(a.name)
 }
@@ -33,7 +33,8 @@ You need to define `current` and `next`.
 This is an iterator that return the Fibonacci numbers
 
 ```
-it=iter{
+func{
+    it=iter{
         this.current=0,
         f0:=0,
         f1:=1,
@@ -45,6 +46,7 @@ it=iter{
         }
     },
     print(list(it))
+}
 ```
 
 ### Module

@@ -1,11 +1,40 @@
 ## Data Types
 
-+ default: real numbers
-+ string: `"str content"`
+### Number
+
++ Real numbers with precision 1e-100.
+
+### String
+
+`"str content"`
+
++ `+` concat
++ `*` repeat
+
+### Collection
+
+> For more information, please use `view(x)` to get the list of the operations of collection
+
++ `(a,b,c)` Tuple
++ `[a,b,c]` List
++ `{a,b,c}` Set
+
++ `+` concat
++ `-` different
++ `*` cartesian product
+
+### Function
+
++ function: `f=(arg1,arg2)=>func{...}`
+
+### Class
+
 + class object: `a=class{}`
 + class definition: `a=(_)=>class{...}`
+
+### Iterator
+
 + iterator: `i=iter{...}`
-+ function: `f=(arg1,arg2)=>func{...}`
 
 ## Builtin Objects
 
@@ -26,7 +55,7 @@
 | `%`   | Mod                   |
 | `**`  |  Pow                  |
 | `&`   | And                   |
-| `|`   | Or                    |
+| `\|`   | Or                    |
 | `^`   | Xor                   |
 | `!`   | Not                   |
 | `==`  |  Equal                |
@@ -36,8 +65,17 @@
 | `>`   | Bigger                |
 | `>=`  |  Not smaller          |
 | `=`   | Assign                |
+| `:=`   | ReAssign                |
+| `+=`   | Plus and Assign                |
+| `-=`   | Minus and Assign                |
+| `*=`   | Multiply and Assign                |
+| `/=`   | Divide and Assign                |
+| `%=`   | Mod and Assign                |
+| `**=`   | Pow and Assign                |
 | `=>`  |  Lambda expression    |
+| `in`  |  Be contained    |
 | `a[index]`| Index expression|
+| `a[l,r]`| Slice |
 | `return <val>`  |  Return values    |
 | `break`  |   Break statement   |
 | `continue`  |   Continue statement   |
