@@ -1,10 +1,10 @@
 <div align="center">
-    <img src="https://github.com/iExpr/iExpr.Core/blob/master/resources/images/core.png?raw=true" width = "20%"/>
+    <img src="https://github.com/ExprSharp/ExprSharp.Core/blob/master/resources/images/exprsharp.png?raw=true" width = "25%"/>
 </div>
 
 > #### A tiny code language based on iExpr.Core.
 
-# ExprSharp
+[-]: #ExprSharp
 
 ## Getting Started
 
